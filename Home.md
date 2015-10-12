@@ -6,24 +6,16 @@
 * コミュニケーションが便利になる
  
 ### 機能:
+* 会員登録
+* パスワードの変更
 * IT語彙をべんきょうする
 * ITをテストする
 * 質問を聞いて、答えことができる
 
-### データベース:
+### ページ:
+* Homepage:Lesson page,Forum,Test pageリンクを表示、IT語彙の授業を説明します
+* Lesson page:IT語彙の授業
+* Forum:ITITについてコミュニケーション
+* Test page:自分の知識をテストします
 
-|カラム名|物理名|型|NULL|初期値|インデックス|
-|---|---|----|---|---|---|
-|ID|id|int|Not null|||
-|Eメール|Email|varchar(256)|Not null|||
-|encrypted_password|encrypted_password|varchar(256)|Not null|||
-|reset_password_token|reset_password_token|varchar(256)||||
-|reset_password_sent_at|reset_password_sent_at|date|||
-|remember_created_at|remember_created_at|date||||
-|sign_in_count|sign_in_count|int|Not null||
-|current_sign_in_at|current_sign_in_at|date||||
-|last_sign_in_at|last_sign_in_at|date||||
-|current_sign_in_ip|current_sign_in_ip|varchar(15)||||
-|last_sign_in_ip|last_sign_in_ip|varchar(256)||||
-|created_at|created_at|date|Not null|||
-|updated_at|updated_at|date|Not null|||
+### [データベース定義]
