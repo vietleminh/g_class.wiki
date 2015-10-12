@@ -18,4 +18,4 @@
 * Forum:ITITについてコミュニケーション
 * Test page:自分の知識をテストします
 
-### [データベース定義]
+### [データベース定義](https://github.com/vietleminh/g_class/wiki)
